@@ -42,13 +42,13 @@ Deferral rate: **46.5%** (cases where the conformal set size > 1, flagged for cl
 
 ---
 
-## Five Technical Claims
+## Features
 
-1. **Hypothesis-conditioned Grad-CAM** — per-grade heatmaps that show *why* each competing hypothesis is considered, not just the top prediction.
-2. **CORN ordinal loss** — 4 nested binary classifiers that respect DR's inherent grade ordering during training.
-3. **Temperature-scaled calibration** — post-hoc NLL minimisation to align predicted confidence with empirical accuracy (ECE 0.065).
-4. **APS conformal prediction** — distribution-free ≥90% coverage guarantee with a principled deferral mechanism (α = 0.1).
-5. **RAG clinical report** — FAISS + sentence-transformers + Llama3, grounded in AAO/WHO/ICO/ADA guidelines.
+- **Hypothesis-conditioned Grad-CAM** — per-grade heatmaps that show *why* each competing hypothesis is considered, not just the top prediction
+- **CORN ordinal loss** — 4 nested binary classifiers that respect DR's inherent grade ordering during training
+- **Temperature-scaled calibration** — post-hoc NLL minimisation; ECE 0.065 on the test set
+- **APS conformal prediction** — distribution-free ≥90% coverage guarantee with a principled deferral mechanism (α = 0.1)
+- **RAG clinical report** — FAISS + sentence-transformers + Llama3, grounded in AAO/WHO/ICO/ADA guidelines
 
 ---
 
@@ -61,7 +61,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-**Key dependencies:** PyTorch ≥ 2.0, timm, torchvision, sentence-transformers, faiss-cpu, gradio, openai-whisper, python-docx
+**Key dependencies:** PyTorch ≥ 2.0, timm, torchvision, sentence-transformers, faiss-cpu, gradio
 
 ---
 
@@ -151,20 +151,3 @@ Upload a fundus image → get a DR grade (0–4), calibrated confidence, conform
 ```
 
 ---
-
-## Citation
-
-If you use this work, please cite:
-
-```bibtex
-@misc{jain2027calibrated,
-  title   = {Calibrated Differential Diagnosis of DR via Hypothesis-Conditioned Attention},
-  author  = {Jain, Vision and Shanthini, A.},
-  year    = {2027}
-}
-```
-
----
-
-**Datasets used:** APTOS 2019 (Kaggle) · IDRiD (IEEE Dataport)  
-**Guidelines:** AAO Preferred Practice Patterns · WHO DR Guidelines · ICO Guidelines · ADA Standards of Care
