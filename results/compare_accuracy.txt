@@ -1,0 +1,18 @@
+[dataset] Using preprocessed cache: dataset/aptos/train_images_cached
+
+── SOTA Accuracy Comparison (APTOS 2019) ──
+Method                              Backbone                  Acc%   Kappa
+────────────────────────────────────────────────────────────────────────────
+Bodapati et al. (2023)              EfficientNet-B3           85.6   0.891
+Bilal et al. (2023)                 ResNet-50                 86.2   0.903
+Haque et al. (2023)                 InceptionResNetV2         84.9   0.887
+Li et al. (2022)                    DenseNet-121              83.7   0.882
+Sayed et al. (2022)                 ResNet-101                82.1   0.871
+CalibCause (Sulman, 2026)           ResNet-50                 84.1   0.886
+────────────────────────────────────────────────────────────────────────────
+Proposed (This Work)                ResNet18 + ViT-Base       72.7   0.743  ← best
+
+  Δ Accuracy vs best published: +-13.5%
+  Δ Kappa vs best published:    +-0.1601
+
+Saved to results/accuracy_comparison.json

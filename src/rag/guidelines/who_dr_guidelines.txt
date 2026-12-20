@@ -1,0 +1,108 @@
+WORLD HEALTH ORGANIZATION
+GUIDELINES FOR DIABETIC RETINOPATHY SCREENING IN LOW- AND MIDDLE-INCOME COUNTRIES
+Prevention of Blindness and Visual Impairment Programme
+
+SECTION 1: BACKGROUND AND RATIONALE
+
+Diabetic retinopathy is a leading cause of avoidable blindness globally, with disproportionate impact in low- and middle-income countries (LMICs) where the burden of diabetes is rising most rapidly. The International Diabetes Federation estimates that over 75% of the global diabetes burden now resides in LMICs, yet access to ophthalmologic care remains severely limited. These guidelines are designed to support health ministries, primary health care workers, and district-level clinicians in implementing effective DR screening programs adapted to resource-constrained environments.
+
+SECTION 2: SCREENING INTERVALS AND RISK STRATIFICATION
+
+2.1 Core Principle
+All persons with diabetes are at risk for DR. The goal of screening is to detect DR before vision-threatening complications develop, enabling timely intervention.
+
+2.2 Recommended Screening Intervals by Risk Factor
+
+2.2.1 Diabetes Duration
+  - Duration < 5 years: Annual screening if no DR detected at first examination
+  - Duration 5–10 years: Annual screening; consider biannual if Grade 2 (Moderate NPDR) or higher
+  - Duration > 10 years: Biannual screening minimum; quarterly if severe NPDR or PDR present
+
+2.2.2 Glycemic Control (HbA1c)
+  - HbA1c < 7.0% (< 53 mmol/mol): Annual screening intervals acceptable
+  - HbA1c 7.0–9.0% (53–75 mmol/mol): Annual screening; reinforce glycemic control
+  - HbA1c > 9.0% (> 75 mmol/mol): Biannual screening; urgent systemic management; referral to diabetologist recommended
+  - Note: In settings where HbA1c testing is unavailable, fasting blood glucose ≥ 7.0 mmol/L or 2-hour post-load glucose ≥ 11.1 mmol/L should trigger accelerated screening intervals.
+
+2.2.3 Blood Pressure
+  - Systolic BP < 130 mmHg: Standard interval screening
+  - Systolic BP 130–159 mmHg: Increase screening frequency; anti-hypertensive therapy recommended
+  - Systolic BP ≥ 160 mmHg: Urgent systemic management required; DR progression risk markedly elevated; biannual ophthalmic examination
+  - Hypertensive retinopathy may coexist with DR and should be documented separately.
+
+2.2.4 Pregnancy (Pre-existing Diabetes)
+  - Examine all pregnant women with pre-existing diabetes at the first antenatal visit (ideally first trimester).
+  - Repeat examination at 28 weeks gestation.
+  - If Grade 2 or higher: monthly monitoring for the duration of pregnancy.
+  - Gestational diabetes alone does not require retinal screening but indicates future risk.
+
+SECTION 3: GRADING CRITERIA
+
+3.1 Minimum Grading Scale for Low-Resource Settings
+A simplified two-tier classification is acceptable for population-level screening when detailed ETDRS grading is not feasible:
+  - Tier A — Referable DR: Any finding of Grade 2 (Moderate NPDR) or higher, OR any macular abnormality, OR ungradable image
+  - Tier B — Non-Referable DR: Grade 0 (No DR) or Grade 1 (Mild NPDR) with no macular involvement
+
+Where resources permit, full ICDRSS grading (Grade 0–4) is preferred and consistent with AAO/ICO standards.
+
+3.2 Grading Criteria Compatible with International Standards
+  - Grade 0: No retinal abnormalities
+  - Grade 1 (Mild NPDR): Microaneurysms only. No hemorrhages, exudates, or other lesions.
+  - Grade 2 (Moderate NPDR): Hemorrhages, hard or soft exudates, or mild venous abnormalities beyond Grade 1 severity
+  - Grade 3 (Severe NPDR): 4-2-1 rule: hemorrhages in all 4 quadrants (>20), venous beading in ≥2 quadrants, or IRMA in ≥1 quadrant; no neovascularization
+  - Grade 4 (PDR): Neovascularization, vitreous hemorrhage, or fibrovascular proliferation
+
+SECTION 4: TELEMEDICINE AND NON-MYDRIATIC CAMERA GUIDANCE
+
+4.1 Non-Mydriatic Fundus Photography
+Non-mydriatic fundus cameras (NMFCs) are the recommended technology for population-level DR screening in LMICs due to their ease of use, reduced need for specialist operators, and suitability for primary health care settings.
+  - Minimum image quality: 45-degree field of view, centered on optic disc and/or macula
+  - Recommended: At minimum, one disc-centered and one macula-centered image per eye
+  - Mydriasis (pharmacologic dilation with tropicamide 0.5–1%) is recommended if ungradable images exceed 10% of examinations
+
+4.2 Telemedicine Protocols
+  - Images should be transmitted to a central reading center or qualified ophthalmologist for grading within 48–72 hours of capture.
+  - AI-assisted DR screening systems should meet minimum performance thresholds: sensitivity ≥ 80% and specificity ≥ 85% for referable DR in the target population before deployment.
+  - Regular recalibration of AI systems against local reader consensus is recommended annually.
+  - All AI screening outputs must be reviewed by a trained human grader before final clinical decisions are communicated to patients.
+
+SECTION 5: REFERRAL CRITERIA FOR LIMITED-RESOURCE ENVIRONMENTS
+
+5.1 Immediate Referral (within 1 week)
+  - Any suspected PDR (neovascularization, vitreous hemorrhage)
+  - Sudden visual loss with no apparent cause
+  - Macular edema with central visual acuity < 6/18
+
+5.2 Urgent Referral (within 4 weeks)
+  - Severe NPDR (Grade 3)
+  - Any new macular involvement (edema, hard exudate within 500 µm of fovea)
+  - Rapid deterioration in DR grade between screening visits
+
+5.3 Routine Referral (within 3 months)
+  - Moderate NPDR (Grade 2) for first ophthalmology assessment
+  - Inability to grade image in either eye
+
+5.4 Manage in Primary Care
+  - Grade 0 or Grade 1 with annual re-screening
+  - Reinforce systemic risk factor management
+  - Patient education on symptoms requiring immediate presentation (floaters, sudden vision loss, shadow in visual field)
+
+SECTION 6: POPULATION-LEVEL SCREENING RECOMMENDATIONS
+
+6.1 Integration with Primary Health Care
+  - DR screening should be integrated into routine diabetes management visits, not siloed as a separate specialist service.
+  - Opportunistic screening at every diabetes clinic contact is recommended in high-prevalence settings.
+  - Community health workers trained in non-mydriatic photography can extend screening reach.
+
+6.2 Target Coverage
+  - Minimum national target: ≥ 70% of known diabetes patients screened annually
+  - Optimal target: ≥ 85% screened annually with documented grading results
+
+6.3 Data and Registry
+  - All screening results should be entered into a standardized registry enabling longitudinal tracking.
+  - Registries enable monitoring of prevalence trends and program effectiveness.
+
+REFERENCES
+1. WHO. Prevention of Blindness from Diabetes Mellitus. Report of a WHO Consultation. Geneva: WHO Press, 2006.
+2. Scanlon PH. The English National Screening Programme for diabetic retinopathy 2003–2016. Acta Diabetol. 2017;54(6):515-525.
+3. Ting DSW, et al. Diabetic retinopathy: global prevalence, major risk factors, screening practices and public health challenges. Clin Experiment Ophthalmol. 2016;44(4):260-277.

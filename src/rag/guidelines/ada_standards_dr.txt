@@ -1,0 +1,109 @@
+AMERICAN DIABETES ASSOCIATION
+STANDARDS OF MEDICAL CARE IN DIABETES — SECTION 12: RETINOPATHY
+Based on ADA Standards of Medical Care 2024
+
+SECTION 12.1: OVERVIEW AND SCOPE
+
+Diabetic retinopathy (DR) is a highly specific neurovascular complication of diabetes mellitus, occurring in nearly all patients with Type 1 DM and over 60% of those with Type 2 DM within 20 years of diagnosis. DR is the most common cause of new blindness in adults aged 20–74 years in developed countries. Prevention and early detection through systematic screening remain the cornerstone of management.
+
+The ADA classifies retinopathy management recommendations by evidence level:
+  Level A: Clear evidence from well-conducted, generalizable randomized controlled trials
+  Level B: Supportive evidence from well-conducted cohort studies
+  Level C: Supportive evidence from poorly controlled or uncontrolled studies
+  Level E: Expert consensus or clinical experience
+
+SECTION 12.2: SCREENING RECOMMENDATIONS
+
+12.2.1 Initial Screening Timing
+  - Type 1 Diabetes Mellitus: Ophthalmologic examination within 5 years after the onset of diabetes. (Evidence Level B)
+    Rationale: DR rarely develops before puberty and is uncommon in the first 5 years of Type 1 DM.
+  - Type 2 Diabetes Mellitus: Ophthalmologic examination shortly after the diagnosis of diabetes. (Evidence Level B)
+    Rationale: Type 2 DM is often undiagnosed for years; DR may already be present at clinical diagnosis.
+  - Preconception and Pregnancy: Women with pre-existing Type 1 or Type 2 DM should be counseled on the risk of development and/or progression of DR. Examination in the first trimester with close follow-up throughout pregnancy and for 1 year postpartum. (Evidence Level B)
+
+12.2.2 Frequency of Follow-up Examinations
+  - If no retinopathy: Every 1–2 years (annual is preferred; biennial acceptable if well-controlled). (Level B)
+  - If mild to moderate NPDR: Every 6–12 months. (Level B)
+  - If severe NPDR: Every 3–4 months or less. (Level B)
+  - If PDR or DME: More frequent examinations as directed by the treating ophthalmologist. (Level E)
+
+12.2.3 Examination Method
+  - Dilated fundus examination by an experienced eye care professional, OR
+  - High-quality fundus photography (mydriatic or non-mydriatic) with remote interpretation by a trained reader.
+  - Optical coherence tomography (OCT) is the gold standard for detecting and monitoring diabetic macular edema (DME).
+  - AI-based screening: ADA endorses the use of validated autonomous AI systems for DR screening in settings where access to eye care professionals is limited, provided the system meets minimum performance standards (sensitivity ≥ 85%, specificity ≥ 85% for referable DR) and has a human-in-the-loop pathway for borderline or uncertain results. (Level C)
+
+SECTION 12.3: RISK FACTORS FOR DR ONSET AND PROGRESSION
+
+Modifiable risk factors (address in every patient):
+  1. Hyperglycemia: Every 1% reduction in HbA1c reduces risk of DR development by approximately 35% and risk of DR progression by approximately 25%. (DCCT, UKPDS — Level A)
+     Target: HbA1c < 7.0% (53 mmol/mol) for most adults. Less stringent targets (< 8.0%) acceptable in elderly or high hypoglycemia risk patients.
+  2. Hypertension: Blood pressure < 130/80 mmHg. Each 10 mmHg reduction in systolic BP reduces DR progression risk by approximately 13%. (UKPDS — Level A)
+     First-line antihypertensive: ACE inhibitor or ARB, especially in patients with proteinuria or CKD.
+  3. Dyslipidemia: Statin therapy reduces cardiovascular risk in all patients with diabetes. Fenofibrate (200 mg/day) reduces DR progression in patients with mild-to-moderate NPDR with dyslipidemia. (FIELD, ACCORD-Eye — Level A for fenofibrate in NPDR)
+  4. Nephropathy: Microalbuminuria and CKD are independent risk factors for DR progression. Optimization of renal function and blood pressure in patients with nephropathy is essential.
+  5. Smoking: Smoking cessation. Smoking doubles the risk of DR progression.
+
+Non-modifiable risk factors (document and use for risk stratification):
+  - Duration of diabetes (strongest predictor)
+  - Genetic susceptibility
+  - Puberty (accelerates progression in Type 1 DM)
+  - Pregnancy
+
+SECTION 12.4: TREATMENT OF DIABETIC RETINOPATHY
+
+12.4.1 Non-Proliferative DR (NPDR) — Grade 0, 1, 2, 3
+  Mild NPDR (Grade 1): Observation only. Systemic optimization. Annual review.
+  Moderate NPDR (Grade 2):
+    - Without DME: Systemic optimization. 6–12 monthly review.
+    - With DME (non-center-involving): Observation or laser. 3–6 monthly OCT.
+    - With center-involving DME (CI-DME): Anti-VEGF therapy (first-line). Intravitreal aflibercept, ranibizumab, or bevacizumab. Monthly until stable, then extend interval.
+  Severe NPDR (Grade 3):
+    - Without high-risk features: Observation with 3–4 monthly review.
+    - With high-risk features (bilateral, pregnancy, pre-cataract surgery, poor compliance): Panretinal photocoagulation (PRP) or anti-VEGF (PANORAMA protocol).
+    - Anti-VEGF for concurrent CI-DME at Grade 3: First-line.
+
+12.4.2 Proliferative DR (PDR) — Grade 4
+  Standard treatment: Panretinal photocoagulation (PRP). 1200–1600 argon laser burns. Causes regression of NVD/NVE in approximately 60% of eyes.
+  High-risk PDR (any of the following): NVD ≥ 1/4 disc area, any NVD with vitreous hemorrhage, NVE ≥ 1/2 disc area with vitreous hemorrhage. → Treat within 2 weeks. (ETDRS — Level A)
+  Anti-VEGF for PDR: Comparable outcomes to PRP for PDR without vitreous hemorrhage (DRCR.net Protocol S). May be preferred in patients with center-involving DME requiring anti-VEGF for DME anyway. Requires reliable follow-up for monthly/bimonthly injections.
+  Vitreoretinal surgery (PPV):
+    - Non-clearing vitreous hemorrhage (>1–3 months)
+    - Tractional retinal detachment involving or threatening macula
+    - Combined tractional-rhegmatogenous retinal detachment (treat urgently)
+
+12.4.3 Diabetic Macular Edema (DME) — Special Consideration
+  DME can occur at any DR grade. It is the leading cause of visual acuity loss in DR (more common than PDR).
+  Classification:
+    - Non-center-involving DME: Edema does not involve foveal center. Often observed or treated with laser.
+    - Center-involving DME (CI-DME): Edema involving the foveal center on OCT. First-line: anti-VEGF.
+  Protocol T (DRCR.net) results: Aflibercept superior to bevacizumab for VA < 20/50 at baseline. All three anti-VEGF agents (aflibercept, ranibizumab, bevacizumab) effective for VA 20/32–20/40 at baseline.
+  Loading dose: Monthly for 5–6 months, then as-needed or treat-and-extend.
+  Refractory DME: Consider dexamethasone implant (Ozurdex) or fluocinolone acetonide implant (Iluvien) for eyes not responding to anti-VEGF.
+
+SECTION 12.5: COUNSELING AND PATIENT EDUCATION
+
+Clinicians should counsel patients with DR on:
+  1. The importance of near-normal glycemic control for preventing DR onset and slowing progression.
+  2. Blood pressure and lipid management targets.
+  3. Smoking cessation.
+  4. Symptoms requiring urgent self-referral: sudden loss of vision, floaters, flashes, shadow or veil in visual field, blurring of central vision.
+  5. DR can progress without symptoms — regular screening is essential even if vision seems normal.
+  6. Pregnancy significantly increases DR progression risk — planning required before conception.
+
+SECTION 12.6: DOCUMENTATION STANDARDS
+
+All encounters should document:
+  - Best-corrected visual acuity (Snellen or LogMAR) in each eye
+  - DR severity grade in each eye (ICDRSS scale, Grade 0–4)
+  - Presence and classification of DME (none, non-center-involving, center-involving)
+  - Treatment given or recommended
+  - Follow-up interval recommended
+  - Referral made or not made, and urgency
+
+REFERENCES
+1. American Diabetes Association Professional Practice Committee. Standards of Medical Care in Diabetes — 2024. Diabetes Care 2024;47(Suppl. 1):S231–S243.
+2. DCCT Research Group. The effect of intensive treatment of diabetes on the development of long-term complications. NEJM. 1993;329:977–986.
+3. UKPDS Group. Intensive blood-glucose control with sulphonylureas or insulin vs conventional treatment. Lancet. 1998;352:837–853.
+4. Writing Committee for the DRCR Diabetic Retinopathy Clinical Research Network. Aflibercept, bevacizumab, or ranibizumab for diabetic macular edema. NEJM. 2015;372:1193–1203.
+5. Gross JG, et al. Panretinal photocoagulation vs intravitreous ranibizumab for proliferative diabetic retinopathy. JAMA. 2015;314:2137–2146.

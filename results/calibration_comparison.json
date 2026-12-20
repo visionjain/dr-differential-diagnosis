@@ -1,0 +1,22 @@
+[
+  {
+    "method": "Uncalibrated",
+    "ece": 0.0501,
+    "mce": 0.3302
+  },
+  {
+    "method": "Platt Scaling",
+    "ece": 0.0268,
+    "mce": 0.3275
+  },
+  {
+    "method": "Histogram Binning",
+    "ece": 0.0501,
+    "mce": 0.3302
+  },
+  {
+    "method": "Temperature Scaling (Ours)",
+    "ece": 0.0979,
+    "mce": 0.2
+  }
+]

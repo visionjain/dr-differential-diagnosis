@@ -1,0 +1,17 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[dataset] Using preprocessed cache: dataset/aptos/train_images_cached
+
+============================================================
+EVALUATION RESULTS
+============================================================
+Accuracy                       0.7312
+Macro F1                       0.4040
+Quadratic Kappa                0.7490
+ECE (↓ better)                 0.1065
+MCE (↓ better)                 0.2334
+------------------------------------------------------------
+APS Coverage (target)          0.90
+APS Coverage (achieved)        0.9700
+Avg Prediction Set Size        2.9441
+Deferral Rate                  0.8267
+============================================================

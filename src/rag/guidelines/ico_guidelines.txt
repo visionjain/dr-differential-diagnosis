@@ -1,0 +1,131 @@
+ICO GUIDELINES FOR DIABETIC EYE CARE
+Source: International Council of Ophthalmology — Guidelines for Diabetic Eye Care (2017, updated 2023)
+
+PART A: CLINICAL GRADING CRITERIA
+
+A.1 Lesion Definitions
+Microaneurysms: Small round red dots (<125 microns diameter) in the superficial retinal layers. The first clinical sign of DR. Represent focal weakness and dilation of capillary walls.
+Hemorrhages: Dot-blot hemorrhages in the inner nuclear/outer plexiform layers (deep). Flame hemorrhages in the nerve fiber layer (superficial). Both indicate capillary rupture and ischemia.
+Hard exudates: Yellow waxy deposits at the boundary of edematous and normal retina. Composed of plasma lipoproteins and macrophages. Indicate macular edema when within 500 microns of the fovea.
+Soft exudates (cotton-wool spots): Fluffy white patches in the NFL. Represent ischemic infarcts of the NFL. Associated with severe NPDR and arteriolar occlusion.
+Venous beading: Irregular dilation and constriction of retinal veins. Strong predictor of progression to PDR.
+Intraretinal microvascular abnormalities (IRMA): Dilated capillary segments bypassing areas of non-perfusion. Can be confused with early NVE.
+Neovascularization: New vessels growing from retinal surface into vitreous. NVD: on/within 1DD of the disc. NVE: elsewhere on the retina. High hemorrhage risk.
+
+A.2 When to Treat
+Mild NPDR (microaneurysms only): No treatment required. Optimize systemic factors. Annual review.
+Moderate NPDR: OCT for macular edema. Anti-VEGF if DME present. 6-12 monthly review.
+Severe NPDR: Consider PRP, especially in type 2 DM where fellow eye has PDR. 3-4 monthly review.
+PDR: PRP within 2 weeks for high-risk characteristics. Anti-VEGF for concurrent DME. Vitrectomy for complications.
+
+PART B: ARTIFICIAL INTELLIGENCE IN DR SCREENING
+B.1 Validation requirements: AI screening tools must be validated on ethnically and geographically diverse datasets. Must report sensitivity, specificity, and AUC separately for each severity level. Must have a human-in-the-loop pathway for uncertain or ungradeable images.
+B.2 Uncertainty communication: AI tools should not present a single diagnosis without communicating confidence. Tools that communicate calibrated probabilities and uncertainty ranges allow clinicians to make better-informed referral decisions.
+B.3 Explainability: Heatmap-based visual explanations (Grad-CAM or similar) are recommended for clinical AI tools. Tools should indicate which retinal region drives the diagnosis to allow clinician verification.
+
+PART C: SPECIAL POPULATIONS
+Pregnancy: DR can accelerate rapidly in the first trimester. Screen at booking, 16-20 weeks, 28 weeks, and 36 weeks. Macular edema often resolves postpartum without treatment.
+Pediatric type 1 DM: Begin screening after 5 years of diagnosis or at puberty, whichever is earlier.
+Elderly patients: Higher rate of comorbidities; OCT is preferred over slit-lamp biomicroscopy for DME grading.
+
+PART D: CLINICAL DECISION SUPPORT — GRADE-BY-GRADE ACTIONS
+
+D.1 Grade 0 (No DR) — Management Protocol
+Clinical action: No ophthalmic treatment required. Focus on systemic risk factor optimization.
+Patient counseling: Inform that absence of DR does not eliminate risk. Vision loss from DR is preventable with consistent monitoring and glycemic control.
+Systemic targets: HbA1c < 7.0%, blood pressure < 130/80 mmHg, LDL-cholesterol < 2.6 mmol/L.
+Follow-up: Annual dilated fundus examination. If HbA1c consistently < 7% and stable for 3+ years, biennial screening acceptable (ADA 2024).
+AI screening note: Grade 0 prediction with high confidence (>85%) and no lesion activation on heatmap supports deferral of ophthalmology referral. If AI uncertainty is high (prediction set includes Grade 1 or higher), refer for confirmatory examination.
+
+D.2 Grade 1 (Mild NPDR) — Management Protocol
+Defining feature: Microaneurysms ONLY. No other diabetic lesions. Microaneurysm count >0.
+Clinical action: No retinal treatment. Reinforce systemic management. Educate patient on progression signs (floaters, blurred vision, shadow in visual field).
+Microaneurysm significance: Microaneurysm turnover (new lesions appearing between visits) is a validated biomarker of DR progression risk. High turnover predicts conversion to Moderate NPDR within 12 months.
+Follow-up: Annual examination. If microaneurysm count is increasing rapidly, consider 6-monthly review.
+AI screening note: Grade 1 prediction with lesion attribution showing only microaneurysm activation (no hemorrhage, no exudate activation) is consistent and reliable. Any hemorrhage activation on heatmap despite Grade 1 classification should prompt clinical review.
+
+D.3 Grade 2 (Moderate NPDR) — Management Protocol
+Defining features: At least one of: dot-blot hemorrhages beyond microaneurysms alone, hard exudates, cotton-wool spots, mild venous dilation. Does NOT meet 4-2-1 rule for Severe NPDR.
+Priority assessment: Evaluate for clinically significant macular edema (CSME) or center-involving DME. Macular involvement changes urgency classification.
+Without macular edema: 6–12 monthly ophthalmology review. Reinforce systemic optimization.
+With macular edema (CSME/CI-DME): Ophthalmology referral within 4 weeks. Anti-VEGF therapy indicated (ranibizumab, bevacizumab, or aflibercept). Visual prognosis good if treated early.
+Systemic management: Intensify glycemic control if HbA1c > 7.5%. Blood pressure control is critical at this stage — elevated BP accelerates macular edema development.
+AI screening note: Grade 2 prediction with hard exudate and hemorrhage activation on lesion heatmap is a clinically coherent pattern. Presence of soft exudate (cotton-wool) activation suggests more advanced Grade 2, approaching Grade 3 severity.
+
+D.4 Grade 3 (Severe NPDR) — Management Protocol
+4-2-1 Rule (any one criterion sufficient):
+  Criterion 1: Intraretinal hemorrhages (>20) in ALL FOUR quadrants
+  Criterion 2: Venous beading in TWO OR MORE quadrants
+  Criterion 3: Prominent IRMA in ONE OR MORE quadrants
+  No neovascularization (presence = Grade 4)
+Urgency: HIGH. Fifty percent of eyes with Severe NPDR develop PDR within 1 year without treatment (ETDRS Study).
+Clinical action: Ophthalmology referral within 2–4 weeks. Consider prophylactic panretinal photocoagulation (PRP) in high-risk patients: Type 2 DM, bilateral severe NPDR, impending cataract surgery, pregnancy, poor follow-up compliance.
+Anti-VEGF consideration: Intravitreal anti-VEGF can cause 2-step or greater DR regression in NPDR eyes (PANORAMA trial). Can defer PRP in selected Grade 3 patients who are reliable for follow-up.
+Follow-up: Every 3–4 months. Immediate presentation if floaters, visual loss, or any change in symptoms.
+AI screening note: Grade 3 prediction with venous beading and IRMA activation on heatmap requires urgent clinical triage. Hypothesis-conditioned CAM showing Grade 4 (PDR) as second hypothesis with >15% probability should trigger immediate ophthalmology referral without waiting for the 2–4 week window.
+
+D.5 Grade 4 (Proliferative DR) — Management Protocol
+Defining feature: Any new vessel growth (NVD or NVE), OR vitreous/preretinal hemorrhage, OR fibrovascular proliferation, OR tractional retinal detachment.
+High-Risk PDR Criteria (ETDRS): NVD ≥ 1/4–1/3 disc area, ANY NVD with vitreous hemorrhage, NVE ≥ 1/2 disc area with vitreous hemorrhage.
+Clinical action: IMMEDIATE ophthalmology referral. Treatment within 1–2 weeks for high-risk characteristics.
+Treatment options:
+  - Panretinal photocoagulation (PRP): Standard treatment. 1200–1600 burns, 2–3 sessions. Causes regression of NVD/NVE in 60–70% of eyes.
+  - Anti-VEGF (adjunctive): Pre-operative injection prior to vitrectomy reduces intraoperative hemorrhage risk. Used as primary treatment in selected cases with concurrent DME.
+  - Vitreoretinal surgery (pars plana vitrectomy): Indicated for non-clearing vitreous hemorrhage (>3 months), tractional retinal detachment, combined traction-rhegmatogenous detachment.
+Patient counseling: Vision loss may already be present. Prognosis depends on macular status. Even treated PDR requires 1–2 monthly follow-up.
+AI screening note: Grade 4 prediction with neovascularization activation on lesion heatmap, particularly at the optic disc region (NVD), is a vision-threatening emergency pattern. Conformal prediction set containing Grade 4 alone (set size = 1) with neovascularization evidence = highest urgency category.
+
+PART E: LESION COMBINATIONS AND DIFFERENTIAL PATTERN RECOGNITION
+
+E.1 Microaneurysms without other lesions
+Pattern: Grade 1 (Mild NPDR). Most common early finding.
+Differential consideration: Cotton-wool spots in a patient with normal blood sugar should raise suspicion for hypertensive retinopathy, not DR alone.
+Management: Annual review. Document microaneurysm location and count for longitudinal tracking.
+
+E.2 Hemorrhages with hard exudates
+Pattern: Grade 2 (Moderate NPDR). Classic presentation.
+Significance: Hard exudates within 500 microns of fovea = clinically significant macular edema (CSME). Requires priority referral regardless of grade.
+Differential: If exudates are circinate (ring-shaped), lipid deposited from leaking microaneurysm cluster. High risk of macular edema.
+
+E.3 Extensive hemorrhages in all quadrants
+Pattern: Grade 3 (Severe NPDR). 4-2-1 rule met by hemorrhage criterion.
+Management: Treat as Grade 3 regardless of whether venous beading or IRMA are present.
+Differential concern: Sub-hyaloid hemorrhage (preretinal) or vitreous hemorrhage upgrades to Grade 4.
+
+E.4 New vessels at optic disc (NVD)
+Pattern: Grade 4 (PDR). Highest risk configuration.
+Significance: NVD carries higher risk of vitreous hemorrhage than NVE. Even small NVD (<1/4 disc area) without vitreous hemorrhage requires PRP.
+AI note: Neovascularization activation concentrated at optic disc on heatmap = NVD hypothesis. Peripheral activation = NVE pattern.
+
+E.5 Vitreous or preretinal hemorrhage
+Pattern: Grade 4 (PDR). Visual emergency.
+Significance: Boat-shaped preretinal hemorrhage below posterior hyaloid is pathognomonic for PDR. Sudden dense floaters = vitreous hemorrhage.
+Referral: Same-day ophthalmology referral indicated.
+
+PART F: INTEGRATION WITH AI DIAGNOSTIC SYSTEMS
+
+F.1 Minimum requirements for clinical-grade AI
+An AI-based DR diagnostic system intended for clinical use should provide, at minimum:
+  - Calibrated probability distribution across all five DR grades (not just a single-label output)
+  - Visual explanation indicating which retinal region drove the prediction (heatmap-level localization)
+  - Uncertainty flag identifying cases that exceed the system's confident operating range
+  - A mechanism to defer ambiguous cases to human specialist review
+  - Outputs grounded in published clinical guidelines, not purely data-driven
+
+F.2 Calibration requirement
+A system predicting "90% Grade 2" should be correct approximately 90% of the time it makes that prediction. Uncalibrated systems may appear accurate on aggregate metrics but misrepresent confidence for individual patients — which is dangerous in a clinical decision support role. Calibration error should be reported alongside accuracy in any validation study.
+
+F.3 Deferral and referral coordination
+AI systems operating in primary care or telemedicine settings should distinguish between:
+  - High-confidence Grade 0 or 1: Continue annual screening, no referral needed
+  - High-confidence Grade 2 without macular involvement: Schedule ophthalmology review within 3 months
+  - High-confidence Grade 2 with macular involvement: Ophthalmology referral within 4 weeks
+  - High-confidence Grade 3: Ophthalmology referral within 2–4 weeks; urgent if venous beading present
+  - High-confidence Grade 4: Same-day or next-day ophthalmology referral
+  - Low confidence / uncertain (AI defers): Ophthalmology referral within 2 weeks for confirmatory grading
+
+REFERENCES
+1. ICO Guidelines for Diabetic Eye Care. International Council of Ophthalmology, 2017 (updated 2023).
+2. Flaxel CJ, et al. Diabetic Retinopathy Preferred Practice Pattern. Ophthalmology. 2020;127(1):P66-P145.
+3. Gross JG, et al. Panretinal Photocoagulation vs Intravitreous Ranibizumab for PDR. JAMA. 2015;314(20):2137-2146.
+4. Wykoff CC, et al. PANORAMA trial: Intravitreal Aflibercept for NPDR. Ophthalmology. 2021;128(7):1004-1015.

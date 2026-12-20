@@ -1,0 +1,61 @@
+{
+  "accuracy": 0.8267394270122783,
+  "macro_f1": 0.6520003116149905,
+  "qwk": 0.8966753073082863,
+  "ece": 0.05496613020623689,
+  "mce": 0.11985699030069202,
+  "aps_coverage": 0.9686221009549796,
+  "avg_set_size": 1.6671214188267394,
+  "deferral_rate": 0.5061391541609823,
+  "per_class_f1": [
+    0.9790209790209791,
+    0.64,
+    0.7935779816513762,
+    0.4318181818181818,
+    0.4155844155844156
+  ],
+  "confusion_matrix": [
+    [
+      350,
+      10,
+      1,
+      0,
+      0
+    ],
+    [
+      3,
+      48,
+      22,
+      1,
+      0
+    ],
+    [
+      1,
+      15,
+      173,
+      11,
+      0
+    ],
+    [
+      0,
+      0,
+      18,
+      19,
+      2
+    ],
+    [
+      0,
+      3,
+      22,
+      18,
+      16
+    ]
+  ],
+  "checkpoints": [
+    "checkpoints/run2b_differential_lr/best_model.pt",
+    "checkpoints/run3_b5_cbam/best_model.pt",
+    "checkpoints/run4_convnext_clip/best_model.pt"
+  ],
+  "use_tta": true,
+  "use_qwk_thresh": true
+}

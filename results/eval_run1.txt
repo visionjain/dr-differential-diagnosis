@@ -1,0 +1,16 @@
+[dataset] Using preprocessed cache: dataset/aptos/train_images_cached
+
+============================================================
+EVALUATION RESULTS
+============================================================
+Accuracy                       0.7271
+Macro F1                       0.4051
+Quadratic Kappa                0.7429
+ECE (↓ better)                 0.0979
+MCE (↓ better)                 0.2000
+------------------------------------------------------------
+APS Coverage (target)          0.90
+APS Coverage (achieved)        0.9659
+Avg Prediction Set Size        2.7790
+Deferral Rate                  0.7872
+============================================================

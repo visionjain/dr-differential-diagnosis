@@ -1,0 +1,149 @@
+DIABETIC RETINOPATHY — TREATMENT DECISION PROTOCOLS
+Clinical Reference for Grade-Based Management and Urgency Classification
+
+SOURCE: Based on AAO PPP 2020, ADA Standards 2024, ETDRS Study, DRCR.net Protocol S and T,
+         PANORAMA trial, RIDE/RISE trials, DRS Study
+
+SECTION 1: URGENCY CLASSIFICATION SYSTEM
+
+The urgency of ophthalmology referral for DR depends on grade and presence of macular edema.
+
+Category 1 — Routine Annual Screening (No referral to ophthalmologist needed if established care)
+  - Grade 0 (No DR): Continue annual screening. Reinforce systemic risk factor control.
+  - Grade 1 (Mild NPDR) without macular involvement: Annual dilated examination.
+
+Category 2 — Non-Urgent Referral (Within 3 months)
+  - Grade 2 (Moderate NPDR) without macular edema: First ophthalmology referral for baseline assessment.
+  - Grade 1 or 2 with ungradable or uncertain image: Refer for in-person examination.
+
+Category 3 — Urgent Referral (Within 4 weeks)
+  - Grade 2 (Moderate NPDR) with any macular involvement (edema, hard exudate within 500 µm of fovea)
+  - Grade 3 (Severe NPDR) confirmed with low disease burden (venous beading in one quadrant only)
+  - Rapid DR progression (grade increase of ≥ 2 steps between screening visits)
+
+Category 4 — Priority Referral (Within 1–2 weeks)
+  - Grade 3 (Severe NPDR) meeting full 4-2-1 criteria
+  - Grade 4 (PDR) without high-risk characteristics
+  - Any grade with new-onset visual acuity reduction not explained by cataract or refraction
+
+Category 5 — Emergency Referral (Same day or next day)
+  - Grade 4 (PDR) with high-risk characteristics (NVD ≥ 1/4 disc area, any NVD + vitreous hemorrhage, NVE + vitreous hemorrhage)
+  - Sudden unexplained visual loss in a patient with known DR
+  - Any suspected vitreous hemorrhage, tractional retinal detachment, or preretinal hemorrhage
+  - Rubeosis iridis (iris neovascularization) — risk of neovascular glaucoma
+
+SECTION 2: TREATMENT PROTOCOLS BY GRADE
+
+2.1 Grade 0 (No DR) — Treatment Protocol
+  Ophthalmic treatment: None.
+  Systemic management (critical):
+    a. Glycemic optimization: Intensify if HbA1c > 7.0%. SGLT-2 inhibitors and GLP-1 agonists may have additional retinoprotective effects (EMPA-REG, LEADER trials).
+    b. Blood pressure: ACE inhibitor or ARB preferred. Target < 130/80 mmHg.
+    c. Lipid management: Statin therapy per cardiovascular risk. Add fenofibrate if triglycerides elevated.
+  Follow-up: Annual dilated fundus examination.
+  Patient education: Explain that normal examination today does not guarantee no DR in future. Symptoms requiring immediate consultation: floaters, flashes, visual field defect, blurred vision.
+
+2.2 Grade 1 (Mild NPDR) — Treatment Protocol
+  Ophthalmic treatment: None. No retinal intervention indicated.
+  Systemic management: Same as Grade 0 — reinforce at every visit.
+  Microaneurysm monitoring: Document location and approximate count. Consider retinal imaging software with automated microaneurysm counting if available.
+  Follow-up: Annual dilated fundus examination.
+  Escalation criteria: Increase to 6-monthly if: microaneurysm count rapidly increasing, HbA1c > 9%, pregnancy, or other high-risk systemic features.
+
+2.3 Grade 2 (Moderate NPDR) — Treatment Protocol
+
+  2.3a Without DME
+    Ophthalmic treatment: Observation.
+    Systemic management: Intensify all risk factor control. Consider fenofibrate addition.
+    Follow-up: 6–12 months. OCT at each visit to monitor for DME development.
+    Patient education: Risk of DME development — importance of near-normal glucose and BP control.
+
+  2.3b With Non-Center-Involving DME (edema present but not at foveal center)
+    Ophthalmic treatment: Options include observation with OCT monitoring, or focal/grid laser (less commonly used now).
+    Follow-up: 3–6 monthly OCT monitoring.
+    Escalation: If DME progresses to center-involving, initiate anti-VEGF (see 2.3c).
+
+  2.3c With Center-Involving DME (CI-DME — foveal center affected on OCT)
+    First-line treatment: Intravitreal anti-VEGF injection.
+    Agent choice:
+      - Best visual acuity (20/32–20/40): Aflibercept, ranibizumab, or bevacizumab equally effective (Protocol T)
+      - Poor visual acuity (< 20/50): Aflibercept superior at 1 year (Protocol T)
+    Dosing: Monthly injections for 5–6 loading doses, then as-needed (PRN) or treat-and-extend based on OCT response.
+    Adjunctive laser: Focal laser may be added for persistent edema after 6+ anti-VEGF injections (Protocol T design).
+    Refractory DME: Consider dexamethasone implant (Ozurdex, 0.7 mg, every 4–6 months) or fluocinolone acetonide implant (Iluvien, 0.19 mg, 3-year release). Greater IOP and cataract risk vs. anti-VEGF.
+    Follow-up: Monthly visits during loading. Extend interval when OCT dry (no subretinal or intraretinal fluid). Never extend beyond 4 months without OCT reassessment.
+
+2.4 Grade 3 (Severe NPDR) — Treatment Protocol
+
+  2.4a Without High-Risk Features (reliable follow-up, no pregnancy, fellow eye intact)
+    Ophthalmic treatment: Observation with close monitoring.
+    Consider anti-VEGF: PANORAMA trial (aflibercept, 2 mg) demonstrated ≥ 2-step DR regression in 80% of Severe NPDR eyes at 2 years. Can prevent PDR development. Requires reliable monthly/bimonthly visits.
+    Follow-up: Every 3–4 months.
+
+  2.4b With High-Risk Features (Type 2 DM, bilateral severe NPDR, impending cataract surgery, pregnancy, poor compliance)
+    Treatment: Panretinal photocoagulation (PRP).
+    PRP protocol: 1200–1600 burns, 500 µm spot size, 0.1s duration, applied in 2–3 sessions 1–2 weeks apart.
+    Post-PRP follow-up: 4–6 weeks after final session, then 3-monthly.
+    Anti-VEGF adjunct: If concurrent CI-DME, treat with anti-VEGF before or concurrent with PRP (PRP alone can worsen DME).
+
+  2.4c With DME at Grade 3
+    Treat DME first with anti-VEGF (DR regression as side effect of anti-VEGF may reduce need for PRP).
+    Reassess DR grade after 6 months of anti-VEGF.
+    If PDR develops despite anti-VEGF: Add PRP.
+
+2.5 Grade 4 (Proliferative DR) — Treatment Protocol
+
+  2.5a Non-High-Risk PDR
+    Definition: NVD < 1/4 disc area without vitreous hemorrhage, NVE < 1/2 disc area without vitreous hemorrhage.
+    Treatment options: PRP vs. anti-VEGF (DRCR.net Protocol S).
+      - PRP: Definitive treatment, permanent. Peripheral vision loss expected (acceptable tradeoff). One to three sessions.
+      - Anti-VEGF (Protocol S): Non-inferior to PRP at 2 years for visual acuity. Avoids peripheral field loss. Requires reliable follow-up for monthly/bimonthly injections. High loss-to-follow-up risk — if patient unreliable, PRP preferred.
+    Follow-up: 4–6 weekly until NVD/NVE resolves or stabilizes. Then 2–3 monthly.
+
+  2.5b High-Risk PDR
+    NVD ≥ 1/4 disc area, ANY NVD with vitreous hemorrhage, or NVE ≥ 1/2 disc area with vitreous hemorrhage.
+    Treatment: PRP within 2 weeks (ETDRS Level A evidence). Do not delay.
+    Anti-VEGF adjunct: Can be given before PRP to rapidly reduce NVD/NVE prior to laser (improves visibility and may reduce number of burns needed).
+    Follow-up: 2–4 weekly until regression documented.
+
+  2.5c PDR with Vitreous Hemorrhage (without NVD)
+    If fundus obscured: B-scan ultrasound to rule out tractional retinal detachment.
+    If no detachment: Observe for 1–3 months (many clear spontaneously).
+    If not clearing at 3 months: Pars plana vitrectomy (PPV) with endolaser.
+    Urgent PPV: Type 1 DM patients (more aggressive disease), if only functioning eye, if tractional detachment detected.
+
+  2.5d PDR with Tractional Retinal Detachment
+    Macula on (not involving fovea): Urgent PPV (within 1–2 weeks) before macula detaches.
+    Macula off: PPV within days (emergency). Visual prognosis worse if macula involved.
+    Combined traction-rhegmatogenous: PPV urgently. Worse prognosis than pure tractional.
+
+SECTION 3: TREATMENT OF RECURRENCE AND REACTIVATION
+
+Recurrence of NVD/NVE after PRP: Additional scatter laser (supplemental PRP). Consider anti-VEGF.
+Recurrence of DME after anti-VEGF: Resume more frequent injections. Consider switching agent (e.g., bevacizumab to aflibercept) or adding steroid implant.
+Vitreous hemorrhage after PRP: Observe 3 months if fundus view adequate. PPV if not clearing.
+Rubeosis after PRP: Anti-VEGF intravitreal injection (rapid regression within days). Treat neovascular glaucoma if IOP elevated (aqueous suppression, cyclodiode laser, tube shunt in selected cases).
+
+SECTION 4: CLINICAL REPORT TEMPLATE FOR AI-ASSISTED DR DIAGNOSIS
+
+4.1 Recommended Report Structure
+  A. Fundus Finding Summary: Description of observed lesion types with activation-based evidence.
+  B. Differential Diagnosis: Probability-ranked list of competing DR grades with calibrated confidence.
+  C. Most Likely Diagnosis: Grade with highest posterior probability and clinical reasoning.
+  D. Urgency Classification: One of five categories from Section 1.
+  E. Recommended Action: Specific next step (annual screening, referral type and timeframe, treatment recommendation).
+  F. Systemic Management Reminder: Glycemic, BP, lipid targets relevant to current grade.
+  G. Follow-up Interval: Recommended time to next examination.
+  H. Guideline Citations: Specific AAO/ADA/ICO guideline statements supporting the recommendations.
+
+4.2 Language Standards for Clinical Reports
+  - Use ICDRSS grade terminology (Grade 0 through Grade 4, with full name: No DR, Mild NPDR, etc.)
+  - Avoid percentage confidence in prose (say "likely Grade 2" not "72% Grade 2")
+  - For high-uncertainty predictions: explicitly state "clinical examination recommended to confirm"
+  - For Grade 3 and 4: use action-oriented language ("urgent referral indicated" not "referral may be considered")
+
+REFERENCES
+1. Flaxel CJ, et al. Diabetic Retinopathy Preferred Practice Pattern. Ophthalmology. 2020;127(1):P66–P145.
+2. ETDRS Research Group. Early photocoagulation for DR. ETDRS Report No. 9. Ophthalmology. 1991;98:766–785.
+3. Writing Committee for DRCR Network. Panretinal photocoagulation vs intravitreous ranibizumab for PDR. JAMA. 2015;314:2137.
+4. Wykoff CC, et al. Efficacy of intravitreal aflibercept for NPDR (PANORAMA). Ophthalmology. 2021;128:1004–1015.

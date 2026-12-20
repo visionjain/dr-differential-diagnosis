@@ -1,0 +1,45 @@
+{
+  "run": "Run 1",
+  "backbone": "ResNet18 + ViT-Base/16",
+  "img_size": 224,
+  "epochs": 20,
+  "best_epoch": 11,
+  "dataset": "APTOS 2019",
+  "split": "70/15/15 stratified",
+  "train_completed": "2026-12-19",
+  "checkpoint": "checkpoints/best_model.pt",
+  "val_metrics": {
+    "accuracy": 0.6967,
+    "f1_macro": 0.3783,
+    "ece": 0.0617
+  },
+  "test_metrics": {
+    "accuracy": 0.7271,
+    "f1_macro": 0.4051,
+    "qwk": 0.7429,
+    "ece_after_calibration": 0.0979,
+    "mce_after_calibration": 0.2000,
+    "temperature": 1.4827
+  },
+  "test_metrics_tta": {
+    "accuracy": 0.7312,
+    "qwk": 0.7490,
+    "ece": 0.1065
+  },
+  "conformal_prediction": {
+    "coverage_target": 0.90,
+    "coverage_achieved": 0.9659,
+    "avg_set_size": 2.779,
+    "deferral_rate": 0.7872
+  },
+  "run2_status": {
+    "backbone": "EfficientNet-B4 + ViT-Base/16",
+    "img_size": 380,
+    "epochs": 40,
+    "extra_data": "IDRiD Part B (413 images)",
+    "mixup": true,
+    "warmup_epochs": 5,
+    "started": "2026-12-19 19:30",
+    "checkpoint_dir": "checkpoints/run2_efficientnet"
+  }
+}

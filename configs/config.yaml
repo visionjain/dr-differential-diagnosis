@@ -1,0 +1,31 @@
+data:
+  aptos_dir: "../dataset/aptos"
+  idrid_grading_image_dir: "../dataset/idrid/B. Disease Grading/1. Original Images/a. Training Set"
+  idrid_grading_csv: "../dataset/idrid/B. Disease Grading/2. Groundtruths/a. IDRiD_Disease Grading_Training Labels.csv"
+  idrid_lesion_image_dir: "../dataset/idrid/A. Segmentation/1. Original Images/a. Training Set"
+  idrid_lesion_mask_dir: "../dataset/idrid/A. Segmentation/2. All Segmentation Groundtruths"
+  use_slic: true
+  batch_size: 16
+  num_workers: 4
+
+model:
+  num_classes: 5
+  use_ordinal: true                      # CORN ordinal loss — recommended
+  simclr_weights: null                   # path to SimCLR pretrained ResNet18, or null
+
+training:
+  epochs: 15
+  lr: 1.0e-4
+  weight_decay: 1.0e-5
+  lesion_loss_weight: 0.3
+  save_dir: "../checkpoints"
+
+calibration:
+  aps_coverage: 0.9                      # 90% statistical coverage guarantee
+
+rag:
+  use_ollama: true
+  ollama_model: "llama3"
+  guidelines_dir: "src/rag/guidelines"
+  embedding_model: "all-MiniLM-L6-v2"
+  top_k_per_grade: 3

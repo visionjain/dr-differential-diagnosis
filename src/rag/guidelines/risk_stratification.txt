@@ -1,0 +1,159 @@
+DIABETIC RETINOPATHY — RISK STRATIFICATION AND PROGRESSION PREDICTION
+Clinical Reference for Individualized Patient Risk Assessment
+
+SOURCE: UKPDS, DCCT/EDIC, ADVANCE, ACCORD-Eye studies; Wisconsin Epidemiologic Study of DR (WESDR);
+         AAO PPP 2020; ADA Standards 2024
+
+SECTION 1: RISK FACTOR FRAMEWORK
+
+DR risk is modifiable and predictable. Risk stratification allows individualized screening intervals and systemic management targets. The following factors should be assessed and documented at every DR screening encounter.
+
+SECTION 2: PRIMARY MODIFIABLE RISK FACTORS
+
+2.1 Glycemic Control (HbA1c)
+Evidence basis: DCCT (Type 1 DM), UKPDS (Type 2 DM) — Level A evidence.
+  - Effect size: 1% reduction in HbA1c → approximately 35% reduction in DR development (DCCT); approximately 25% reduction in DR progression (UKPDS).
+  - Current target: < 7.0% (< 53 mmol/mol) for most adults. Individualize for patient age, comorbidities, and hypoglycemia risk.
+  - Accelerated correction warning: Rapid improvement of glycemic control in patients with longstanding poor control can paradoxically worsen DR in the short term ("early worsening phenomenon"). Monitor closely with 3-monthly examination if HbA1c decreases > 2% in one year.
+
+Risk category by HbA1c:
+  HbA1c < 7.0%: Low progressive risk. Annual screening intervals appropriate.
+  HbA1c 7.0–8.0%: Moderate risk. Annual screening. Reinforce glycemic management.
+  HbA1c 8.0–9.0%: Elevated risk. 6-monthly screening if Grade 1–2 present. Intensify systemic management.
+  HbA1c > 9.0%: High risk. 6-monthly screening at all grades. Urgent systemic management referral.
+
+2.2 Hypertension
+Evidence basis: UKPDS, ADVANCE, HOT study — Level A.
+  - Effect size: 10 mmHg reduction in systolic BP → approximately 13% reduction in DR progression (UKPDS).
+  - Target: < 130/80 mmHg. Stricter targets (< 120/70) may provide incremental benefit but risk adverse events.
+  - Preferred agents: ACE inhibitors (enalapril, lisinopril) or ARBs (losartan, valsartan) — provide renal and DR protection beyond blood pressure lowering per se (EUCLID, RASS studies).
+  - Renin-angiotensin-aldosterone system (RAAS) blockade is first-line regardless of blood pressure level if proteinuria or microalbuminuria is present.
+
+Risk category by blood pressure:
+  Systolic < 130 mmHg: Low additional risk. Standard screening intervals.
+  Systolic 130–149 mmHg: Moderate additional risk. Reinforce antihypertensive therapy at each visit.
+  Systolic ≥ 150 mmHg: High additional risk. Treat hypertension urgently. Accelerate DR screening to 6-monthly if any NPDR present.
+
+2.3 Dyslipidemia
+Evidence basis: FIELD trial, ACCORD-Eye study — Level A for fenofibrate effect on NPDR.
+  - Fenofibrate (200 mg/day) reduced need for laser treatment by 31% (FIELD) and reduced DR progression by 40% at 4 years (ACCORD-Eye), independent of lipid-lowering effects.
+  - Recommended in patients with mild-to-moderate NPDR and dyslipidemia (elevated triglycerides, low HDL).
+  - Statin therapy: Recommended for cardiovascular risk reduction. No specific anti-DR effect beyond lipid lowering.
+  - Hard exudates on fundus examination often reflect systemic dyslipidemia — assess lipid panel when extensive hard exudates present.
+
+Risk category by lipid status:
+  LDL < 2.6 mmol/L, TG < 1.7 mmol/L: Low additional risk.
+  LDL 2.6–3.5 mmol/L, TG 1.7–2.3 mmol/L: Moderate risk. Statin initiation/optimization.
+  LDL > 3.5 mmol/L or TG > 2.3 mmol/L: High risk. Intensify lipid management. Consider fenofibrate if NPDR present.
+
+2.4 Nephropathy and Renal Status
+  - Proteinuria and CKD are independent risk factors for DR, beyond shared glycemic/hypertensive drivers.
+  - Microalbuminuria (urine albumin-creatinine ratio > 30 mg/g) → double DR prevalence compared to normoalbuminuric patients.
+  - CKD Stage 3+ (eGFR < 60 mL/min/1.73m²) → strong association with severe NPDR and PDR.
+  - Action: Document CKD/nephropathy status. Accelerate DR screening frequency if renal function declining.
+
+2.5 Smoking
+  - Current smoking approximately doubles risk of DR progression (meta-analysis, 7 cohort studies).
+  - Nicotine-associated vasoconstriction impairs retinal perfusion.
+  - Action: Document smoking status at every visit. Provide cessation counseling and pharmacotherapy referral.
+
+SECTION 3: PRIMARY NON-MODIFIABLE RISK FACTORS
+
+3.1 Duration of Diabetes
+Strongest single predictor of DR prevalence and severity.
+  - Type 1 DM: Nearly 100% prevalence of some DR by 20 years duration (WESDR).
+    5 years: DR in ~25%; 10 years: ~60%; 15 years: ~80%; 20 years: ~99%
+  - Type 2 DM: Lower prevalence at any given duration due to variable disease onset.
+    At diagnosis: DR in ~21% (undiagnosed years before clinical presentation)
+    10 years: ~67%; 15 years: ~74%
+  - Action: Document diabetes duration. Flag patients approaching high-risk duration thresholds (5 years for Type 1, 10 years for Type 2) for intensified monitoring.
+
+3.2 Diabetes Type
+  - Type 1 DM: Higher absolute risk of PDR; faster progression when it occurs.
+  - Type 2 DM: Higher absolute risk of DME (more common); PDR risk lower at equivalent duration.
+  - Implication for screening: Type 1 DM warrants more aggressive DR surveillance, particularly in adolescence and young adulthood.
+
+3.3 Age and Puberty
+  - DR is rare before puberty regardless of diabetes duration.
+  - Puberty accelerates DR progression in Type 1 DM (hormonal and growth factor effects).
+  - Screening initiation adjusted accordingly (begin at puberty OR 5 years after diagnosis, whichever is earlier).
+
+SECTION 4: HIGH-RISK CLINICAL SCENARIOS
+
+4.1 Pregnancy in Known DR Patient
+  - Risk: Rapid progression (grade increase ≥ 2 steps) during pregnancy in up to 30% of Type 1 DM patients with pre-existing DR.
+  - Risk factors for pregnancy-related progression: Poor pre-pregnancy control, existing Grade 2 or higher, rapid glycemic improvement in first trimester.
+  - Screening protocol: First trimester, then 16–20 weeks, 28 weeks, 36 weeks, 6–12 weeks postpartum.
+  - Important: Gestational diabetes alone does NOT increase DR risk. Only pre-existing DM.
+
+4.2 Cataract Surgery in DR Patient
+  - Cataract surgery can accelerate DR progression and precipitate DME in NPDR patients.
+  - Pre-operative assessment: Grade all DR. Treat any DME pre-operatively.
+  - Severe NPDR: Consider prophylactic PRP before surgery.
+  - Post-operative monitoring: 1-month follow-up examination for DR/DME reassessment.
+
+4.3 Systemic Surgery or Acute Illness
+  - Major surgery, infections, or acute metabolic decompensation can transiently worsen DR.
+  - Resume DR monitoring within 3 months of recovery.
+
+4.4 Rapid Glycemic Improvement
+  - HbA1c decrease > 2% in 12 months from sustained poor control → early worsening risk.
+  - Mechanism: Rapid normalization of blood glucose causes paradoxical increase in retinal perfusion pressure and microvascular stress.
+  - Action: Examine 3 months after major glycemic improvement. Alert patient and referring physician.
+
+SECTION 5: COMPOSITE RISK SCORING
+
+5.1 Low Risk (Annual screening, standard interval)
+  All of:
+  - Grade 0 or Grade 1 DR
+  - HbA1c < 7.5%
+  - SBP < 140 mmHg
+  - No proteinuria
+  - Non-smoker
+  - Diabetes duration < 10 years
+
+5.2 Moderate Risk (6-monthly screening, intensify systemic management)
+  Any one of:
+  - Grade 2 DR without DME
+  - HbA1c 7.5–9.0%
+  - SBP 140–159 mmHg
+  - Microalbuminuria present
+  - Smoking (current)
+  - Diabetes duration 10–20 years with Grade 1–2 DR
+
+5.3 High Risk (3–4 monthly screening, ophthalmology involvement mandatory)
+  Any one of:
+  - Grade 3 DR (Severe NPDR)
+  - Any DME (center or non-center involving)
+  - HbA1c > 9.0%
+  - CKD Stage 3+ with DR present
+  - Pregnancy with Grade 2 or higher DR
+
+5.4 Urgent / Emergency (Immediate ophthalmology referral)
+  Any one of:
+  - Grade 4 DR (PDR)
+  - Sudden visual loss
+  - Vitreous hemorrhage or tractional detachment suspected
+  - Iris neovascularization (rubeosis iridis)
+
+SECTION 6: CLINICAL REPORTING LANGUAGE FOR RISK STRATIFICATION
+
+For AI-generated DR reports, the following language standards are recommended:
+
+Grade 0, low risk: "No diabetic retinal lesions identified. Continue annual screening. Optimize HbA1c (< 7%), blood pressure (< 130/80 mmHg), and lipid management."
+
+Grade 1, low risk: "Mild non-proliferative diabetic retinopathy (microaneurysms only). No immediate referral indicated. Annual dilated fundus examination. Reinforce glycemic and blood pressure targets."
+
+Grade 2, without DME: "Moderate non-proliferative diabetic retinopathy. Ophthalmology referral within 3 months for baseline assessment. 6–12 monthly monitoring. Intensify systemic risk factor management."
+
+Grade 2, with macular involvement: "Moderate non-proliferative diabetic retinopathy with macular edema. Urgent ophthalmology referral within 4 weeks. Anti-VEGF therapy likely indicated. OCT required for DME classification."
+
+Grade 3: "Severe non-proliferative diabetic retinopathy. Priority ophthalmology referral within 1–2 weeks. High risk of progression to proliferative DR within 1 year. Panretinal photocoagulation or anti-VEGF therapy should be considered."
+
+Grade 4: "Proliferative diabetic retinopathy. IMMEDIATE ophthalmology referral. Vision-threatening condition. Panretinal photocoagulation within 2 weeks indicated. Assess for high-risk characteristics (NVD/vitreous hemorrhage)."
+
+REFERENCES
+1. Klein R, et al. The Wisconsin Epidemiologic Study of DR. Arch Ophthalmol. 1984;102(4):527–532.
+2. DCCT Research Group. Progression of retinopathy with intensive vs conventional treatment. Ophthalmology. 1995;102:647–661.
+3. Chew EY, et al. Effects of medical therapies on retinopathy progression in Type 2 diabetes (ACCORD-Eye). NEJM. 2010;363:233–244.
+4. Keech AC, et al. Effect of fenofibrate on DR in Type 2 diabetes (FIELD study). Lancet. 2007;370:1687–1697.

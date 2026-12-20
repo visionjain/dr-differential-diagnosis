@@ -1,0 +1,140 @@
+AMERICAN ACADEMY OF OPHTHALMOLOGY
+PREFERRED PRACTICE PATTERN: DIABETIC RETINOPATHY
+Clinical Guidelines for Screening, Grading, and Management
+
+SECTION 1: INTRODUCTION AND SCOPE
+
+Diabetic retinopathy (DR) remains the leading cause of new blindness among working-age adults in developed countries. These guidelines provide evidence-based recommendations for the screening, diagnosis, grading, and management of DR based on the International Clinical Diabetic Retinopathy Disease Severity Scale (ICDRSS), which is consistent with the Early Treatment Diabetic Retinopathy Study (ETDRS) framework. These recommendations apply to all individuals with Type 1 or Type 2 diabetes mellitus.
+
+SECTION 2: DISEASE SEVERITY CLASSIFICATION
+
+2.1 Grade 0 — No Apparent Retinopathy
+Definition: No retinal abnormalities detectable on funduscopic examination.
+Lesion criteria: Absence of microaneurysms, hemorrhages, exudates, neovascularization, or any other diabetic retinal lesion.
+Clinical significance: Patient remains at risk. Glycemic control and blood pressure management are paramount to prevention.
+Quality of Evidence: I (Based on DCCT/UKPDS randomized controlled trial data)
+
+2.2 Grade 1 — Mild Non-Proliferative Diabetic Retinopathy (Mild NPDR)
+Definition: Microaneurysms only, with no other diabetic retinal lesions present.
+Lesion criteria:
+  - Microaneurysms: Discrete saccular outpouchings of retinal capillary walls, appearing as small red dots (< 125 µm) on fundus photography
+  - No intraretinal hemorrhages
+  - No hard exudates
+  - No cotton-wool spots
+  - No venous abnormalities
+  - No neovascularization
+Clinical significance: Early stage. Risk of progression to vision-threatening DR is low but nonzero. Microaneurysm count and turnover may predict progression.
+Quality of Evidence: I
+
+2.3 Grade 2 — Moderate Non-Proliferative Diabetic Retinopathy (Moderate NPDR)
+Definition: More than microaneurysms alone, but less severe than the criteria for severe NPDR.
+Lesion criteria (one or more of the following):
+  - Dot and blot intraretinal hemorrhages (more extensive than Grade 1)
+  - Hard exudates: Lipid deposits appearing as bright yellow-white lesions with sharp margins, typically located in the outer plexiform layer
+  - Cotton-wool spots (soft exudates): Focal areas of nerve fiber layer infarction appearing as fluffy white lesions with indistinct borders
+  - Mild venous caliber abnormalities (mild venous dilation)
+  - Some intraretinal microvascular abnormalities (IRMA) may be present but do not meet Grade 3 criteria
+Clinical significance: Moderate risk of progression to proliferative DR within 1–3 years. Ophthalmology referral recommended if macular involvement is present (clinically significant macular edema, CSME).
+Quality of Evidence: I–II
+
+2.4 Grade 3 — Severe Non-Proliferative Diabetic Retinopathy (Severe NPDR)
+Definition: Any one of the following criteria (the "4-2-1 rule"):
+  - More than 20 intraretinal hemorrhages in each of four quadrants
+  - Venous beading in two or more quadrants
+  - Prominent intraretinal microvascular abnormalities (IRMA) in one or more quadrants
+  - No signs of proliferative retinopathy (no neovascularization)
+Lesion criteria in detail:
+  - Intraretinal hemorrhages: Dot, blot, or flame-shaped hemorrhages exceeding 20 per quadrant in at least one quadrant
+  - Venous beading: Irregular, sausage-like variations in venous caliber indicating severe ischemia
+  - IRMA: Dilated, tortuous intraretinal vessels in areas of capillary nonperfusion
+Clinical significance: HIGH RISK. Approximately 50% of eyes with severe NPDR develop PDR within one year. Urgent ophthalmology referral is mandatory. Panretinal photocoagulation (PRP) may be considered in high-risk cases.
+Quality of Evidence: I (ETDRS Study)
+
+2.5 Grade 4 — Proliferative Diabetic Retinopathy (PDR)
+Definition: Presence of one or more of the following:
+  - Neovascularization of the disc (NVD): New vessels within one disc diameter of the optic disc
+  - Neovascularization elsewhere (NVE): New vessels at any other retinal location
+  - Vitreous or preretinal hemorrhage
+  - Fibrovascular proliferation
+  - Tractional retinal detachment
+Lesion criteria:
+  - New vessel growth arising from the optic disc or peripheral retina
+  - Preretinal hemorrhage: Blood between the posterior hyaloid face and the inner retinal surface
+  - Fibrous proliferation: White, fibrovascular membranes adherent to the vitreous
+Clinical significance: VISION-THREATENING. Immediate ophthalmology referral required. High-risk PDR (NVD ≥ 1/4–1/3 disc area, or any NVD with vitreous hemorrhage) requires urgent treatment.
+Quality of Evidence: I (ETDRS Study, DRS Study)
+
+SECTION 3: SCREENING RECOMMENDATIONS
+
+3.1 Screening Initiation
+  - Type 1 Diabetes: Initial dilated fundus examination within 5 years of diagnosis onset, then annually.
+  - Type 2 Diabetes: Dilated fundus examination at time of diagnosis (DR may be present at diagnosis), then annually.
+  - Pregnancy (pre-existing diabetes): Examine in first trimester; re-examine every 1–3 months during pregnancy.
+  Quality of Evidence: I
+
+3.2 Screening Intervals by Severity
+  - Grade 0 (No DR): Annually; every 1–2 years if well-controlled and stable
+  - Grade 1 (Mild NPDR): Annually
+  - Grade 2 (Moderate NPDR): Every 6–12 months; immediate referral if CSME present
+  - Grade 3 (Severe NPDR): Every 3–4 months; consider prompt PRP in high-risk patients
+  - Grade 4 (PDR): Immediate ophthalmology referral; treat within 2–4 weeks for high-risk PDR
+  Quality of Evidence: I–II
+
+SECTION 4: MANAGEMENT RECOMMENDATIONS
+
+4.1 Systemic Risk Factor Modification (All Grades)
+  - Glycemic control: Target HbA1c < 7.0% (53 mmol/mol). Reduction of HbA1c by 1% reduces DR progression risk by approximately 35%. (Quality of Evidence: I — DCCT, UKPDS)
+  - Blood pressure control: Target < 130/80 mmHg. ACE inhibitors or ARBs preferred in patients with microalbuminuria. (Quality of Evidence: I — UKPDS, ADVANCE)
+  - Lipid management: Statin therapy for cardiovascular risk reduction. Fenofibrate may reduce progression of mild-to-moderate NPDR. (Quality of Evidence: II — FIELD, ACCORD-Eye)
+
+4.2 Laser Photocoagulation
+  - Focal/grid laser: Indicated for center-involving diabetic macular edema (CI-DME) in selected cases. Largely superseded by anti-VEGF therapy.
+  - Panretinal photocoagulation (PRP): Indicated for high-risk PDR and may be considered for severe NPDR in high-risk patients (poor follow-up, impending cataract surgery, pregnancy).
+  Quality of Evidence: I (DRS, ETDRS Studies)
+
+4.3 Anti-VEGF Therapy
+  - First-line treatment for center-involving DME: Ranibizumab (0.3 mg), bevacizumab (1.25 mg), or aflibercept (2 mg) intravitreal injection.
+  - Loading phase: Monthly injections for 3–6 months followed by treat-and-extend or pro re nata (PRN) protocols.
+  - Anti-VEGF agents have also demonstrated regression of DR severity by ≥2 steps in NPDR.
+  Quality of Evidence: I (DRCR.net Protocol T, RIDE/RISE trials)
+
+4.4 Vitreoretinal Surgery
+  - Indicated for: Non-clearing vitreous hemorrhage (> 3 months), tractional retinal detachment involving or threatening the macula, combined traction-rhegmatogenous retinal detachment.
+  - Pars plana vitrectomy with membrane peeling and endolaser.
+  Quality of Evidence: II
+
+SECTION 5: DOCUMENTATION AND REPORTING STANDARDS
+
+5.1 Minimum Documentation
+  - Bilateral dilated fundus examination
+  - Best-corrected visual acuity
+  - Intraocular pressure
+  - Grading of DR severity per ICDRSS in each eye
+  - Presence and severity of diabetic macular edema
+  - Fundus photography or OCT where available
+
+5.2 Telemedicine and Remote Screening
+  - Validated non-mydriatic fundus camera systems with AI-assisted screening are acceptable for initial screening in primary care settings.
+  - Positive screens or ungradable images must be referred for in-person ophthalmologic examination.
+  - Quality metrics: sensitivity ≥ 85%, specificity ≥ 90% for referable DR recommended.
+  Quality of Evidence: II–III
+
+SECTION 6: SPECIAL POPULATIONS
+
+6.1 Pediatric Patients (Type 1 Diabetes)
+  - Screening should begin at age 10 or 5 years after diagnosis, whichever is later.
+  - Annual examination thereafter.
+
+6.2 Patients with Renal Disease
+  - Renal failure and proteinuria are independent risk factors for DR progression.
+  - More frequent monitoring (every 3–6 months) recommended.
+
+6.3 Patients Undergoing Cataract Surgery
+  - Pre-operative assessment and optimization of DR recommended.
+  - Severe NPDR or PDR: consider PRP before or at time of surgery to reduce risk of post-operative progression.
+
+REFERENCES
+1. ETDRS Research Group. Fundus photographic risk factors for progression of diabetic retinopathy. ETDRS Report Number 12. Ophthalmology. 1991;98(5 Suppl):823-833.
+2. DCCT Research Group. The effect of intensive treatment of diabetes on the development and progression of long-term complications. NEJM. 1993;329(14):977-986.
+3. Wilkinson CP, et al. Proposed international clinical diabetic retinopathy and diabetic macular edema disease severity scales. Ophthalmology. 2003;110(9):1677-1682.
+4. DRCR.net Protocol T. Aflibercept, bevacizumab, or ranibizumab for diabetic macular edema. NEJM. 2015;372(13):1193-1203.

@@ -1,0 +1,59 @@
+{
+  "our_results": {
+    "method": "Proposed (This Work)",
+    "backbone": "ResNet18 + ViT-Base",
+    "accuracy": 72.71,
+    "macro_f1": 0.4051,
+    "kappa": 0.7429,
+    "ece": 0.0979,
+    "coverage_rate": 0.97,
+    "avg_set_size": 2.839,
+    "deferral_rate": 80.08
+  },
+  "published_results": [
+    {
+      "method": "Bodapati et al. (2023)",
+      "backbone": "EfficientNet-B3",
+      "accuracy": 85.6,
+      "kappa": 0.891,
+      "source": "Int. J. Inf. Technol."
+    },
+    {
+      "method": "Bilal et al. (2023)",
+      "backbone": "ResNet-50",
+      "accuracy": 86.2,
+      "kappa": 0.903,
+      "source": "IEEE J. Biomed. Health Inform."
+    },
+    {
+      "method": "Haque et al. (2023)",
+      "backbone": "InceptionResNetV2",
+      "accuracy": 84.9,
+      "kappa": 0.887,
+      "source": "Diagnostics"
+    },
+    {
+      "method": "Li et al. (2022)",
+      "backbone": "DenseNet-121",
+      "accuracy": 83.7,
+      "kappa": 0.882,
+      "source": "IEEE Trans. Med. Imag."
+    },
+    {
+      "method": "Sayed et al. (2022)",
+      "backbone": "ResNet-101",
+      "accuracy": 82.1,
+      "kappa": 0.871,
+      "source": "IEEE Access"
+    },
+    {
+      "method": "CalibCause (Sulman, 2026)",
+      "backbone": "ResNet-50",
+      "accuracy": 84.1,
+      "kappa": 0.886,
+      "source": "arXiv 2026"
+    }
+  ],
+  "delta_vs_best_accuracy": -13.49,
+  "delta_vs_best_kappa": -0.1601
+}
