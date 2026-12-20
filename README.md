@@ -1,6 +1,6 @@
 # Calibrated Differential Diagnosis of DR via Hypothesis-Conditioned Attention
 
-> **B.Tech Major Project** · SRM Institute of Science and Technology  
+> **M.Tech Specialization Project** · SRM Institute of Science and Technology  
 > Vision Jain · Supervisor: Dr. A. Shanthini
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
@@ -161,7 +161,7 @@ If you use this work, please cite:
   title   = {Calibrated Differential Diagnosis of DR via Hypothesis-Conditioned Attention},
   author  = {Jain, Vision and Shanthini, A.},
   year    = {2027},
-  note    = {B.Tech Major Project, SRM Institute of Science and Technology}
+  note    = {M.Tech Specialization Project, SRM Institute of Science and Technology}
 }
 ```
 
