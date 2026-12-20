@@ -160,8 +160,7 @@ If you use this work, please cite:
 @misc{jain2027calibrated,
   title   = {Calibrated Differential Diagnosis of DR via Hypothesis-Conditioned Attention},
   author  = {Jain, Vision and Shanthini, A.},
-  year    = {2027},
-  note    = {M.Tech Specialization Project, SRM Institute of Science and Technology}
+  year    = {2027}
 }
 ```
 
